@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "Symmetry"
+name = "BB UV Symmetry"
+version = "1.0.0"
+description = "Uses UVs to make mesh symmetry"
+website = "https://github.com/riouxr/UV-Symmetry"
+tagline = "Uses UVs to make mesh symmetry"
+maintainer = "Blender Bob"
+categories = ["Mesh"]
+blender_version_min = "4.2.0"
+license = ["GPL-3.0-or-later"]
+type = "add-on"
+copyright = ["2025 Robert Rioux"]
